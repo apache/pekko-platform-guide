@@ -4,6 +4,13 @@ We follow the standard GitHub [fork & pull](https://help.github.com/articles/usi
 
 You're always welcome to submit your PR straight away and start the discussion (without reading the rest of this wonderful doc, or the README.md). The goal of these notes is to make your experience contributing to Apache Pekko as smooth and pleasant as possible. We're happy to guide you through the process once you've submitted your PR.
 
+## Pull request titles
+
+A type prefix is optional. Both `Document the Antora build` and
+`doc: document the Antora build` are descriptive pull request titles.
+Individual commits do not need a type prefix. When squash-merging, maintainers can edit
+the final commit subject to describe the change.
+
 # The Pekko Community
 
 In case of questions about the contribution process or for discussion of specific issues please use the [GitHub Discussions](https://github.com/apache/pekko-platform-guide/discussions) for this project.
