@@ -19,4 +19,6 @@ under the License.
 
 # Agent guidance
 
+Follow the [review workflow](CONTRIBUTING.md#reviewing-changes) for new-file license checks and focused commits.
+
 When drafting a pull request, you may use the [optional title examples](CONTRIBUTING.md#pull-request-titles).
