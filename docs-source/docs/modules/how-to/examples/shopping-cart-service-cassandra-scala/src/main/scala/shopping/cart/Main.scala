@@ -1,5 +1,7 @@
 package shopping.cart
 
+// Keep imports inside their documentation tags.
+// scalafix:off OrganizeImports
 import org.apache.pekko.actor.typed.scaladsl.Behaviors
 import org.apache.pekko.actor.typed.ActorSystem
 import org.apache.pekko.management.cluster.bootstrap.ClusterBootstrap
@@ -13,6 +15,7 @@ import org.apache.pekko.grpc.GrpcClientSettings
 import org.apache.pekko.stream.connectors.cassandra.scaladsl.CassandraSessionRegistry
 
 // end::ItemPopularityProjection[]
+// scalafix:on OrganizeImports
 
 object Main {
 

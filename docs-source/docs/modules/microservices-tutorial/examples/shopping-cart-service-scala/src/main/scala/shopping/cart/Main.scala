@@ -1,5 +1,7 @@
 package shopping.cart
 
+// Keep imports inside their documentation tags.
+// scalafix:off OrganizeImports
 import org.apache.pekko.actor.typed.scaladsl.Behaviors
 import org.apache.pekko.actor.typed.ActorSystem
 import org.apache.pekko.management.cluster.bootstrap.ClusterBootstrap
@@ -33,6 +35,7 @@ object Main {
 
   def init(system: ActorSystem[_], orderService: ShoppingOrderService): Unit = {
     // end::SendOrderProjection[]
+    // scalafix:on OrganizeImports
     ScalikeJdbcSetup.init(system)
 
     PekkoManagement(system).start()

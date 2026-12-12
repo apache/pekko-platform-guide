@@ -3,6 +3,8 @@ package shopping.cart
 
 // end::obj[]
 
+// Keep imports inside their documentation tags.
+// scalafix:off OrganizeImports
 // tag::commands[]
 import org.apache.pekko.actor.typed.ActorRef
 import org.apache.pekko.pattern.StatusReply
@@ -28,6 +30,7 @@ import org.apache.pekko.persistence.typed.scaladsl.Effect
 import org.apache.pekko.persistence.typed.scaladsl.ReplyEffect
 
 // end::commandHandler[]
+// scalafix:on OrganizeImports
 
 // tag::obj[]
 object ShoppingCart {
