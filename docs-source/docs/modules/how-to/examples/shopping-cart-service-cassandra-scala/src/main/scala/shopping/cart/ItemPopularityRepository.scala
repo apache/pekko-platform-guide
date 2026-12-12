@@ -1,3 +1,5 @@
+// Keep imports inside their documentation tags.
+// scalafix:off OrganizeImports
 // tag::trait[]
 // tag::impl[]
 package shopping.cart
@@ -8,6 +10,7 @@ import org.apache.pekko.Done
 import scala.concurrent.ExecutionContext
 import org.apache.pekko.stream.connectors.cassandra.scaladsl.CassandraSession
 // end::impl[]
+// scalafix:on OrganizeImports
 
 // tag::trait[]
 

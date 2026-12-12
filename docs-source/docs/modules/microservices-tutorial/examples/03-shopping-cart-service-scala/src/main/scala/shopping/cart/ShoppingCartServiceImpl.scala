@@ -1,5 +1,7 @@
 package shopping.cart
 
+// Keep imports inside their documentation tags.
+// scalafix:off OrganizeImports
 import java.util.concurrent.TimeoutException
 
 import scala.concurrent.Future
@@ -16,6 +18,7 @@ import org.apache.pekko.actor.typed.ActorRef
 import org.apache.pekko.pattern.StatusReply
 
 // end::moreOperations[]
+// scalafix:on OrganizeImports
 
 class ShoppingCartServiceImpl(system: ActorSystem[_])
     extends proto.ShoppingCartService {
